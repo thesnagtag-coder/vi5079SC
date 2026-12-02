@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<title>The Breathing House Taster - Ventilation, Humidity &amp; Radon Record | Beneath the Surface by The Snag Tag</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16243F">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Air Check">
+<title>Home Ventilation, Humidity & Radon Record - Free Taster | Beneath the Surface by The Snag Tag</title>
 <meta name="description" content="8 real ventilation and indoor air checks for home buyers or home owners: extractor fans, condensation, humidity and radon. Free, 5 minutes, no signup - from The Snag Tag.">
 <style>
 :root{
@@ -186,7 +193,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <span class="topbar-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M8 13h6a1.5 1.5 0 1 0-1.5-1.5"/><path d="M8 16h8a1.5 1.5 0 1 1-1.5 1.5"/></svg></span>
     <div>
       <div class="topbar-name">Beneath the <span>Surface</span></div>
-      <div class="topbar-sub">by The Snag Tag &middot; The Breathing House Taster</div>
+      <div class="topbar-sub">by The Snag Tag &middot; Home Ventilation, Humidity & Radon Record Taster</div>
     </div>
   </div>
   <div class="topbar-tools">
@@ -205,7 +212,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <div class="hook">
       <span class="hook-badge">🌬️ For home buyers and home owners</span>
       <h1>Fresh air in. <em>Moisture out.</em></h1>
-      <p class="lede">Real points, pulled from The Breathing House, the Full Edition by The Snag Tag. Fans that vent outside, humidity you can measure, radon you can test for. No signup, no scare tactics.</p>
+      <p class="lede">Real points, pulled from Home Ventilation, Humidity & Radon Record, the Full Edition by The Snag Tag. Fans that vent outside, humidity you can measure, radon you can test for. No signup, no scare tactics.</p>
       <div class="hook-facts">
         <div class="hook-fact"><div class="n">8</div><div class="t">real checks</div></div>
         <div class="hook-fact"><div class="n">~5</div><div class="t">minutes</div></div>
@@ -281,8 +288,10 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
         <h4>Today's check opened part of the picture. Here's what's still closed:</h4>
         <ul id="bridgeStillList"></ul>
       </div>
-      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open The Breathing House - Full Edition &rarr;</a>
+      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Home Ventilation, Humidity & Radon Record - Full Edition &rarr;</a>
       <div class="note">One-time purchase. Works offline, on any device, no subscription.</div>
+      <a class="btn btn-ghost" id="mapsBtn" href="https://snagtag.gumroad.com/l/snag-maps" target="_blank" rel="noopener" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Want every hidden spot in one app? See Snag Maps &rarr;</a>
+      <div class="note">Snag Maps: all 12 Beneath the Surface topics as tappable house maps, in one app.</div>
       <button class="btn btn-ghost" id="saveResultsBtn" type="button" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Not ready yet? Save my results instead &rarr;</button>
       <div class="note">Downloads a copy of exactly what you found today, free, no email needed. Nothing here disappears, but nothing reminds you either, so keep it somewhere you'll see it.</div>
     </div>
@@ -318,7 +327,7 @@ const PRODUCTS = {
         "how": "With permission, switch on each bathroom and WC fan and listen. Check windows in these rooms open. Note any room with neither.",
         "standard": "US EPA: run the bathroom fan or open the window when showering. UK Government guidance: bathrooms need ventilation powerful enough to remove moisture from showering and bathing.",
         "tip": "Pull the light cord or switch in a windowless WC. Many fans start with the light.",
-        "src": "Source: Beneath the Surface - Ventilation, Master Check (Bathroom and WC extraction) · EPA Mold & Moisture · UK Gov Damp & Mould"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Trail Point (Bathroom and WC extraction) · EPA Mold & Moisture · UK Gov Damp & Mold"
       },
       {
         "zone": "Wet rooms",
@@ -331,20 +340,20 @@ const PRODUCTS = {
         "how": "Look outside the kitchen wall or roof for a vent outlet in line with the hood or fan. No outlet usually means it recirculates. Ask the seller.",
         "standard": "US EPA: local bathroom or kitchen fans that exhaust outdoors remove contaminants directly from the room. UK Government guidance: extractor fans linked to the outside, preferably near the hob.",
         "tip": "Walk round the outside of the kitchen. The outlet is usually a small grille or cowl.",
-        "src": "Source: Beneath the Surface - Ventilation, Master Check (Kitchen extraction) · EPA Improving IAQ · UK Gov Damp & Mould"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Trail Point (Kitchen extraction) · EPA Improving IAQ · UK Gov Damp & Mold"
       },
       {
         "zone": "Signs",
         "verb": "Look",
-        "title": "Did you see mould spots or heavy condensation?",
+        "title": "Did you see mold spots or heavy condensation?",
         "prompt": "Check <strong>corners, window frames</strong> and behind furniture, not just open walls.",
         "yes": "No, none seen",
         "no": "Yes, or didn't look",
-        "why": "Mould and condensation show where moisture is not being removed. Fresh paint can hide them for a while.",
+        "why": "Mold and condensation show where moisture is not being removed. Fresh paint can hide them for a while.",
         "how": "Look in bedroom corners, around windows, behind wardrobes and on bathroom ceilings. Photograph anything you find and ask the seller what was done about it.",
         "standard": "US EPA: if you see condensation or moisture collecting on windows, walls or pipes, act quickly to dry the surface and reduce the moisture source. Checking behind furniture: professional practice.",
         "tip": "Open wardrobes on outside walls and look at the back corners too.",
-        "src": "Source: Beneath the Surface - Ventilation, Master Check (Mould spots) · EPA Mold & Moisture · Professional practice"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Trail Point (Mold spots) · EPA Mold & Moisture · Professional practice"
       },
       {
         "zone": "Radon",
@@ -357,7 +366,7 @@ const PRODUCTS = {
         "how": "Ask the seller for a radon test result and its date. Check your national radon map if one exists. If there's no test, plan one after you move in.",
         "standard": "WHO: radon enters through cracks in floors, floor-wall junctions and gaps around pipes; measure over at least 3 months. US EPA: fix at 4 pCi/L (about 150 Bq/m³) or higher. National levels differ.",
         "tip": "Ask for the lab report itself, not just 'it was fine'. The number and the unit matter.",
-        "src": "Source: Beneath the Surface - Ventilation, Radon Test Record · WHO Radon · EPA Radon"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Radon Test Record · WHO Radon · EPA Radon"
       },
       {
         "zone": "Wet rooms",
@@ -370,7 +379,7 @@ const PRODUCTS = {
         "how": "Follow the dryer hose. It should go through an outside wall or window vent. Condenser and heat pump dryers don't need an outside vent.",
         "standard": "US EPA: vent appliances that produce moisture, such as clothes dryers, to the outside where possible.",
         "tip": "Check the label on the dryer door. It says whether it's a vented or condenser model.",
-        "src": "Source: Beneath the Surface - Ventilation, Master Check (Dryer vented outside) · EPA Mold & Moisture"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Trail Point (Dryer vented outside) · EPA Mold & Moisture"
       },
       {
         "zone": "Airflow",
@@ -383,7 +392,7 @@ const PRODUCTS = {
         "how": "Look at the top of window frames for a slot with a slider. Check it isn't painted or taped shut. Note rooms without them.",
         "standard": "UK Government guidance: replacement windows are required to have trickle vents under building regulations, and they should be controllable by the occupant. Requirements differ in other countries.",
         "tip": "Slide each vent open and closed to check it moves freely.",
-        "src": "Source: Beneath the Surface - Ventilation, Master Check (Trickle vents) · UK Gov Damp & Mould"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Trail Point (Trickle vents) · UK Gov Damp & Mold"
       },
       {
         "zone": "Airflow",
@@ -396,7 +405,7 @@ const PRODUCTS = {
         "how": "Walk round the outside and look at the base of the walls. Note any vents covered by soil, paths, decking, plants or new building work.",
         "standard": "Checking air bricks are clear: professional practice.",
         "tip": "Photograph each side of the house at ground level. It's a quick record of every vent.",
-        "src": "Source: Beneath the Surface - Ventilation, Air Sweep (Air bricks) · Professional practice"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition),Hiding Place (Air bricks) · Professional practice"
       },
       {
         "zone": "Airflow",
@@ -409,7 +418,7 @@ const PRODUCTS = {
         "how": "With permission, try a window in every room. Note any that are stuck, painted shut or missing a handle.",
         "standard": "US EPA: opening windows and doors when the weather permits increases the outdoor ventilation rate.",
         "tip": "Check for window keys. A locked window with no key is as good as a fixed one.",
-        "src": "Source: Beneath the Surface - Ventilation, Master Check (Windows open) · EPA Improving IAQ"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Trail Point (Windows open) · EPA Improving IAQ"
       }
     ]
   },
@@ -430,7 +439,7 @@ const PRODUCTS = {
         "how": "Switch the fan on before the shower and leave it running afterwards, or open the window. Keep the door closed so moisture doesn't spread.",
         "standard": "US EPA: run the bathroom fan or open the window when showering. UK Government guidance: open windows wide after bathing.",
         "tip": "Leave the fan running while you dry off and get dressed.",
-        "src": "Source: Beneath the Surface - Ventilation, Safe steps · EPA Mold & Moisture · UK Gov Damp & Mould"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Safe steps · EPA Mold & Moisture · UK Gov Damp & Mold"
       },
       {
         "zone": "Wet rooms",
@@ -443,7 +452,7 @@ const PRODUCTS = {
         "how": "Switch the fan on when you start cooking, or open a window. Use pan lids to cut the steam.",
         "standard": "US EPA: use exhaust fans or open windows whenever cooking, running the dishwasher or dishwashing. UK Government guidance: cook with pan lids on.",
         "tip": "Put the lid on while bringing water to the boil. It's quicker too.",
-        "src": "Source: Beneath the Surface - Ventilation, Safe steps · EPA Mold & Moisture · UK Gov Damp & Mould"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Safe steps · EPA Mold & Moisture · UK Gov Damp & Mold"
       },
       {
         "zone": "Measure",
@@ -452,11 +461,11 @@ const PRODUCTS = {
         "prompt": "EPA guidance: below 60%, <strong>ideally 30-50%</strong>.",
         "yes": "Yes, it's in range",
         "no": "No, or it's higher",
-        "why": "Humidity readings show whether moisture is building up before mould appears.",
+        "why": "Humidity readings show whether moisture is building up before mold appears.",
         "how": "Use a simple digital hygrometer. Check the main bedroom first thing in the morning and the bathroom after showers. Keep a note of readings.",
         "standard": "US EPA: keep indoor humidity below 60 percent, ideally between 30 and 50 percent relative humidity.",
         "tip": "Leave the hygrometer in one room for a few days before moving it. The pattern matters more than one reading.",
-        "src": "Source: Beneath the Surface - Ventilation, Humidity Log · EPA Mold & Moisture"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Humidity Log · EPA Mold & Moisture"
       },
       {
         "zone": "Habits",
@@ -469,7 +478,7 @@ const PRODUCTS = {
         "how": "Dry washing outdoors when you can. Indoors, use a room with a window open or the fan running, and keep the door closed.",
         "standard": "UK Government guidance: dry laundry outdoors if possible.",
         "tip": "Use the bathroom with the fan on as your indoor drying room.",
-        "src": "Source: Beneath the Surface - Ventilation, Master Check (Laundry drying) · UK Gov Damp & Mould"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Trail Point (Laundry drying) · UK Gov Damp & Mold"
       },
       {
         "zone": "Airflow",
@@ -482,7 +491,7 @@ const PRODUCTS = {
         "how": "Pull large furniture on outside walls a little away from the wall so air can move behind it.",
         "standard": "UK Government guidance: keep a gap between furniture and external walls.",
         "tip": "A hand's width gap is easy to check without a tape measure.",
-        "src": "Source: Beneath the Surface - Ventilation, Master Check (Gap behind furniture) · UK Gov Damp & Mould"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Trail Point (Gap behind furniture) · UK Gov Damp & Mold"
       },
       {
         "zone": "Radon",
@@ -495,7 +504,7 @@ const PRODUCTS = {
         "how": "Buy a long-term test kit from a recognised lab or your national radon programme. Place it in the lowest lived-in level for at least 3 months, then send it back for analysis.",
         "standard": "WHO: measure over at least 3 months for an annual average. US EPA: fix at 4 pCi/L (about 150 Bq/m³) or higher; consider fixing between 2 and 4 pCi/L. National levels differ.",
         "tip": "Write the start date on your calendar so you remember to send the kit back.",
-        "src": "Source: Beneath the Surface - Ventilation, Radon Test Record · WHO Radon · EPA Radon"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Radon Test Record · WHO Radon · EPA Radon"
       },
       {
         "zone": "Signs",
@@ -508,7 +517,7 @@ const PRODUCTS = {
         "how": "Wipe windows, sills and frames each morning, then open a window to let the moisture out. Note which rooms are worst.",
         "standard": "US EPA: if you see condensation or moisture collecting on windows, walls or pipes, act quickly to dry the wet surface and reduce the moisture source.",
         "tip": "Keep a small squeegee on the bedroom windowsill.",
-        "src": "Source: Beneath the Surface - Ventilation, Safe steps · EPA Mold & Moisture"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Safe steps · EPA Mold & Moisture"
       },
       {
         "zone": "Airflow",
@@ -521,19 +530,19 @@ const PRODUCTS = {
         "how": "Check the slider at the top of each window frame and open it. Consider the window vent position (partly open, locked) when you can.",
         "standard": "UK Government guidance: trickle vents controllable by the occupant; keep windows in the vent position where feasible. Requirements differ by country.",
         "tip": "Open them all on the same day you check your smoke alarms.",
-        "src": "Source: Beneath the Surface - Ventilation, Master Check (Trickle vents) · UK Gov Damp & Mould"
+        "src": "Source: Home Ventilation, Humidity & Radon Record (Full Edition), Trail Point (Trickle vents) · UK Gov Damp & Mold"
       }
     ]
   }
 };
 const BRIDGE_STILL = {
   "buyer": [
-    "<strong>The full 16-area Air Sweep</strong>: kitchen and bathroom extraction, dryer vents, windows, trickle vents, air bricks, roof space, mould and radon.",
-    "<strong>20 Master Checks</strong>, a humidity log, a radon test record, questions for the seller and a printable record."
+    "<strong>All 16 Hiding Places</strong>: kitchen and bathroom extraction, dryer vents, windows, trickle vents, air bricks, roof space, mold and radon.",
+    "<strong>20 Trail Points</strong>, a humidity log, a radon test record, questions for the seller and a printable record."
   ],
   "owner": [
     "<strong>A Humidity Log</strong> that flags readings above 60% or outside 30-50%, plus a Radon Test Record that compares your result with EPA and WHO levels.",
-    "<strong>20 Master Checks, a 16-area Air Sweep</strong>, 3-photo evidence, 13 cited safe steps and a printable record."
+    "<strong>20 Trail Points, 16 Hiding Places</strong>, 3-photo evidence, 13 cited safe steps and a printable record."
   ]
 };
 const BEHAVIOUR_FIRST = {
@@ -690,7 +699,7 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
   const dateStr = new Date().toLocaleDateString(undefined, {year:'numeric',month:'long',day:'numeric'});
   const rowsFlag = flagItems.map(c=>'<div class="row flag"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.how)+'</span><em>'+escHtml(c.src)+'</em></div>').join('') || '<p style="color:#6B7A93">Nothing flagged - every check today was already sorted.</p>';
   const rowsSafe = safeItems.map(c=>'<div class="row safe"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.tip)+'</span></div>').join('') || '<p style="color:#6B7A93">Nothing marked sorted yet.</p>';
-  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My The Breathing House Taster - '+dateStr+'</title>'
+  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Home Ventilation, Humidity & Radon Record Taster - '+dateStr+'</title>'
     + '<style>body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:#F7FAFD;color:#16243F;max-width:640px;margin:0 auto;padding:32px 20px;line-height:1.6}'
     + 'h1{font-size:1.5rem;margin:0 0 4px}p.sub{color:#6B7A93;margin:0 0 26px;font-size:14px}'
     + 'h2{font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#6B7A93;margin:26px 0 10px}'
@@ -699,10 +708,10 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
     + '.row strong{display:block;font-size:14.5px;margin-bottom:3px}.row span{font-size:13.5px;color:#44546F;display:block}.row em{font-size:12px;color:#6B7A93;display:block;margin-top:4px}'
     + '.cta{display:inline-block;margin-top:22px;background:linear-gradient(135deg,'+p.accent+','+p.accentDark+');color:#fff;font-weight:700;padding:13px 20px;border-radius:10px;text-decoration:none}'
     + 'footer{margin-top:30px;padding-top:16px;border-top:1px solid #C9D6E8;font-size:11.5px;color:#6B7A93}</style></head><body>'
-    + '<h1>My The Breathing House Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
+    + '<h1>My Home Ventilation, Humidity & Radon Record Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
     + '<h2>Check today</h2>' + rowsFlag
     + '<h2>Already sorted</h2>' + rowsSafe
-    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get the complete Ventilation &amp; Indoor Air tool &rarr;</a>'
+    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get Home Ventilation, Humidity & Radon Record, the Full Edition &rarr;</a>'
     + '<footer>Educational general guidance from The Snag Tag, a NEBOSH &amp; OSHA trained HSE professional. Not a ventilation survey. Saved locally to your device; nothing was sent anywhere.</footer>'
     + '</body></html>';
   const blob = new Blob([html], {type:'text/html'});
@@ -770,15 +779,15 @@ function renderResult(){
   document.getElementById('qwBody').textContent = qw.how;
 
   const bridgeBody = flagCount === 0
-    ? 'You\'re sorted on all ' + total + ' of today\'s checks. The Breathing House, the Full Edition, goes much further: a 16-area air sweep, a humidity log, a radon test record, an Evidence File with photo evidence and a printable record.'
-    : 'Today\'s check found ' + flagCount + ' of the most commonly missed ventilation gaps. The Breathing House, the Full Edition, helps you log humidity room by room, record radon results, and track each issue until it is put right.';
+    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Home Ventilation, Humidity & Radon Record, the Full Edition, goes much further: 16 Hiding Places, a humidity log, a radon test record, an Evidence File with photo evidence and a printable record.'
+    : 'Today\'s check found ' + flagCount + ' of the most commonly missed ventilation gaps. Home Ventilation, Humidity & Radon Record, the Full Edition, helps you log humidity room by room, record radon results, and track each issue until it is put right.';
   document.getElementById('bridgeBody').textContent = bridgeBody;
 
   const stillItems = BRIDGE_STILL[state.product] || [];
   document.getElementById('bridgeStillList').innerHTML = stillItems.map(li=>'<li>'+li+'</li>').join('');
 
   document.getElementById('proBtn').href = GUMROAD_URL;
-  document.getElementById('proBtn').textContent = 'Open The Breathing House - Full Edition →';
+  document.getElementById('proBtn').textContent = 'Open Home Ventilation, Humidity & Radon Record - Full Edition →';
 }
 
 function applyMode(m){
@@ -805,5 +814,6 @@ if(state.started && state.product && state.idx < CHECKS.length && !(state.answer
   show('screen-choose');
 }
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>
